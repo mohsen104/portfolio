@@ -10,17 +10,19 @@ export default function Experience() {
           {[
             {
               company: "Fara Ofogh Company",
-              role: "Senior Frontend Developer / Team Lead",
+              role: "Frontend Developer",
               date: "Apr 2025 – Present",
               projects: [
                 {
-                  items: [
-                    "Promoted to Lead within a year; led frontend architecture, code quality, and delivery for a team of 3, set code review standards, and mentored 2 junior developers.",
-                    "Architected a Turborepo monorepo from scratch: 5+ apps, shared packages, feature-based layout, multi-stage GitLab CI.",
-                    "Built a real-time GIS map system with MapLibre and WebSocket, rendering 5,000+ markers and polygons smoothly via clustering.",
-                    "Reached 80% test coverage with Jest, Vitest, and React Testing Library across 40+ critical flows, plus Playwright E2E tests.",
-                    "Improved LCP from 4.5s to 0.8s on the latest app, along with INP and CLS, with server state managed through TanStack Query.",
-                    "Implemented httpOnly cookie auth across 5 apps, resolving 3 high-severity findings from a security audit/pentest",
+                  items: 
+[
+  "Designed and implemented a Turborepo monorepo for 3 applications built with React, TypeScript, Vite, and MUI, with approximately 20 internal packages and a feature-based architecture.",
+  "Improved Lighthouse Performance scores from approximately 50–60 to 95–100 through lazy loading, tree shaking, and Gzip compression.",
+  "Developed real-time GIS features for a logistics and fleet management platform using MapLibre and SignalR, including vehicle location visualization, live tracking, and geospatial analysis.",
+  "Implemented GitLab CI pipelines, multi-stage Docker builds, and independent versioning for all 3 applications.",
+  "Built over 100 reusable components, a custom data table, and shared infrastructure for CRUD pages; developed analytical charts using Apache ECharts.",
+  "Developed unit and integration tests with Vitest and React Testing Library, and end-to-end tests with Playwright."
+
                   ],
                 },
               ],
