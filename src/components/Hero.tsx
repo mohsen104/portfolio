@@ -17,12 +17,7 @@ export default function Hero() {
             Based In <span className="font-extrabold">Iran</span>.
           </p>
           <p className="mt-5 max-w-xl text-xs leading-5 text-neutral-600">
-            Frontend Developer with 3 years of production experience in React,
-            TypeScript, and Next.js, plus hands-on backend work in Go and
-            Node.js. Experienced in leading teams, reviewing code, and mentoring
-            developers through training and internal tooling. A fast,
-            self-driven learner who enjoys collaborating across product, design,
-            and backend teams to ship reliable, high-quality software.
+            Frontend Developer with over 3 years of production experience in React, TypeScript, and Next.js, complemented by hands-on backend experience in Go (Golang). A dedicated, self-driven learner who takes ownership, welcomes feedback, and continually works to deepen technical skills. Enjoys solving challenging problems and collaborating with teams to deliver reliable, maintainable software.
           </p>
           <div className="mt-6 flex items-center gap-3">
             <a
